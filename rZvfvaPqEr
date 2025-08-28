@@ -1,0 +1,21 @@
+```python
+import random
+
+# Randomly generate a list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Find the maximum number in the list
+max_num = max(numbers)
+
+# Calculate the sum of all numbers in the list
+total = sum(numbers)
+
+# Sort the list in descending order
+sorted_numbers = sorted(numbers, reverse=True)
+
+# Print the results
+print("Generated numbers:", numbers)
+print("Maximum number:", max_num)
+print("Total sum:", total)
+print("Sorted numbers:", sorted_numbers)
+```
